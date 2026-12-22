@@ -83,127 +83,127 @@ The global Machine Identity Management market is estimated at **$2.64B–$4.70B 
 
 
 
-- **[Istio (`istio/istio`)](https://github.com/istio/istio)** [![GitHub stars](https://img.shields.io/github/stars/istio/istio?style=social&color=white)](https://github.com/istio/istio/stargazers)  
+- **[Istio (`istio/istio`)](https://github.com/istio/istio)** [![GitHub_Stars](https://img.shields.io/github/stars/istio/istio?style=social&color=white)](https://github.com/istio/istio/stargazers)  
 
   CNCF graduated service mesh providing SPIFFE-compliant cryptographic workload identities, automatic mTLS, and fine-grained service-to-service authorization policies.
 
 
 
-- **[Keycloak (`keycloak/keycloak`)](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak (`keycloak/keycloak`)](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
 
   CNCF open-source Identity and Access Management server supporting OAuth 2.0 Client Credentials, Signed JWT service accounts, token exchange, and dynamic client registration.
 
 
 
-- **[Vault (`hashicorp/vault`)](https://github.com/hashicorp/vault)** [![GitHub stars](https://img.shields.io/github/stars/hashicorp/vault?style=social&color=white)](https://github.com/hashicorp/vault/stargazers)  
+- **[Vault (`hashicorp/vault`)](https://github.com/hashicorp/vault)** [![GitHub_Stars](https://img.shields.io/github/stars/hashicorp/vault?style=social&color=white)](https://github.com/hashicorp/vault/stargazers)  
 
   Foundational BSL-licensed secrets and identity broker automating dynamic credential leases across PostgreSQL, MySQL, AWS, GCP, Azure, and Kubernetes.
 
 
 
-- **[Infisical (`Infisical/infisical`)](https://github.com/Infisical/infisical)** [![GitHub stars](https://img.shields.io/github/stars/Infisical/infisical?style=social&color=white)](https://github.com/Infisical/infisical/stargazers)  
+- **[Infisical (`Infisical/infisical`)](https://github.com/Infisical/infisical)** [![GitHub_Stars](https://img.shields.io/github/stars/Infisical/infisical?style=social&color=white)](https://github.com/Infisical/infisical/stargazers)  
 
   Open-source secrets management, internal PKI, and machine identity platform supporting Universal Auth, Kubernetes/AWS/OIDC native auth, and dynamic database leases.
 
 
 
-- **[Authentik (`goauthentik/authentik`)](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+- **[Authentik (`goauthentik/authentik`)](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
 
   Self-hosted open-source Identity Provider supporting OAuth2/OIDC machine service accounts, proxy outpost auth, and LDAP.
 
 
 
-- **[Teleport Community Edition (`gravitational/teleport`)](https://github.com/gravitational/teleport)** [![GitHub stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
+- **[Teleport Community Edition (`gravitational/teleport`)](https://github.com/gravitational/teleport)** [![GitHub_Stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
 
   Open-source zero-trust infrastructure access plane featuring Teleport Machine ID (`tbot`) to issue short-lived SSH and X.509 certificates to CI/CD runners and microservices.
 
 
 
-- **[Ory Hydra (`ory/hydra`)](https://github.com/ory/hydra)** [![GitHub stars](https://img.shields.io/github/stars/ory/hydra?style=social&color=white)](https://github.com/ory/hydra/stargazers)  
+- **[Ory Hydra (`ory/hydra`)](https://github.com/ory/hydra)** [![GitHub_Stars](https://img.shields.io/github/stars/ory/hydra?style=social&color=white)](https://github.com/ory/hydra/stargazers)  
 
   Cloud-native open-source OAuth 2.0 and OpenID Connect server engineered for high-throughput machine-to-machine client credentials and mTLS-bound access tokens.
 
 
 
-- **[cert-manager (`cert-manager/cert-manager`)](https://github.com/cert-manager/cert-manager)** [![GitHub stars](https://img.shields.io/github/stars/cert-manager/cert-manager?style=social&color=white)](https://github.com/cert-manager/cert-manager/stargazers)  
+- **[cert-manager (`cert-manager/cert-manager`)](https://github.com/cert-manager/cert-manager)** [![GitHub_Stars](https://img.shields.io/github/stars/cert-manager/cert-manager?style=social&color=white)](https://github.com/cert-manager/cert-manager/stargazers)  
 
   CNCF graduated Kubernetes controller automating the issuance, rotation, and renewal of X.509 machine certificates from Let's Encrypt, Vault/OpenBao, Venafi, and private CAs.
 
 
 
-- **[Linkerd (`linkerd/linkerd2`)](https://github.com/linkerd/linkerd2)** [![GitHub stars](https://img.shields.io/github/stars/linkerd/linkerd2?style=social&color=white)](https://github.com/linkerd/linkerd2/stargazers)  
+- **[Linkerd (`linkerd/linkerd2`)](https://github.com/linkerd/linkerd2)** [![GitHub_Stars](https://img.shields.io/github/stars/linkerd/linkerd2?style=social&color=white)](https://github.com/linkerd/linkerd2/stargazers)  
 
   CNCF graduated ultralight service mesh providing zero-config automatic mTLS and cryptographic workload identity for Kubernetes pods.
 
 
 
-- **[Dex (`dexidp/dex`)](https://github.com/dexidp/dex)** [![GitHub stars](https://img.shields.io/github/stars/dexidp/dex?style=social&color=white)](https://github.com/dexidp/dex/stargazers)  
+- **[Dex (`dexidp/dex`)](https://github.com/dexidp/dex)** [![GitHub_Stars](https://img.shields.io/github/stars/dexidp/dex?style=social&color=white)](https://github.com/dexidp/dex/stargazers)  
 
   CNCF sandbox federated OpenID Connect (OIDC) provider bridging upstream identity providers with Kubernetes clusters and machine service accounts.
 
 
 
-- **[OpenBao (`openbao/openbao`)](https://github.com/openbao/openbao)** [![GitHub stars](https://img.shields.io/github/stars/openbao/openbao?style=social&color=white)](https://github.com/openbao/openbao/stargazers)  
+- **[OpenBao (`openbao/openbao`)](https://github.com/openbao/openbao)** [![GitHub_Stars](https://img.shields.io/github/stars/openbao/openbao?style=social&color=white)](https://github.com/openbao/openbao/stargazers)  
 
   Linux Foundation MPL-2.0 open-source fork of HashiCorp Vault providing dynamic secrets generation, AppRole/Kubernetes/JWT machine auth, PKI, and transit encryption.
 
 
 
-- **[Smallstep Step-CA (`smallstep/certificates`)](https://github.com/smallstep/certificates)** [![GitHub stars](https://img.shields.io/github/stars/smallstep/certificates?style=social&color=white)](https://github.com/smallstep/certificates/stargazers)  
+- **[Smallstep Step-CA (`smallstep/certificates`)](https://github.com/smallstep/certificates)** [![GitHub_Stars](https://img.shields.io/github/stars/smallstep/certificates?style=social&color=white)](https://github.com/smallstep/certificates/stargazers)  
 
   Apache-2.0 private Certificate Authority and ACME/OIDC server automating short-lived X.509 TLS and SSH certificates for containers, VMs, and microservices.
 
 
 
-- **[Warpgate (`warp-tech/warpgate`)](https://github.com/warp-tech/warpgate)** [![GitHub stars](https://img.shields.io/github/stars/warp-tech/warpgate?style=social&color=white)](https://github.com/warp-tech/warpgate/stargazers)  
+- **[Warpgate (`warp-tech/warpgate`)](https://github.com/warp-tech/warpgate)** [![GitHub_Stars](https://img.shields.io/github/stars/warp-tech/warpgate?style=social&color=white)](https://github.com/warp-tech/warpgate/stargazers)  
 
   Smart, lightweight Rust bastion host and protocol-aware proxy (SSH, HTTPS, MySQL, PostgreSQL) requiring zero client software and recording full audit sessions.
 
 
 
-- **[External Secrets Operator (`external-secrets/external-secrets`)](https://github.com/external-secrets/external-secrets)** [![GitHub stars](https://img.shields.io/github/stars/external-secrets/external-secrets?style=social&color=white)](https://github.com/external-secrets/external-secrets/stargazers)  
+- **[External Secrets Operator (`external-secrets/external-secrets`)](https://github.com/external-secrets/external-secrets)** [![GitHub_Stars](https://img.shields.io/github/stars/external-secrets/external-secrets?style=social&color=white)](https://github.com/external-secrets/external-secrets/stargazers)  
 
   CNCF sandbox Kubernetes operator securely synchronizing machine credentials and rotated secrets from OpenBao, Vault, AWS Secrets Manager, and Infisical into K8s Secrets.
 
 
 
-- **[Sigstore Cosign (`sigstore/cosign`)](https://github.com/sigstore/cosign)** [![GitHub stars](https://img.shields.io/github/stars/sigstore/cosign?style=social&color=white)](https://github.com/sigstore/cosign/stargazers)  
+- **[Sigstore Cosign (`sigstore/cosign`)](https://github.com/sigstore/cosign)** [![GitHub_Stars](https://img.shields.io/github/stars/sigstore/cosign?style=social&color=white)](https://github.com/sigstore/cosign/stargazers)  
 
   Keyless OIDC-backed cryptographic signing and verification of machine artifacts, containers, and CI/CD builds.
 
 
 
-- **[Pomerium (`pomerium/pomerium`)](https://github.com/pomerium/pomerium)** [![GitHub stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
+- **[Pomerium (`pomerium/pomerium`)](https://github.com/pomerium/pomerium)** [![GitHub_Stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
 
   Open-source identity-aware access proxy enforcing continuous OIDC/JWT policy verification and mTLS device/service authentication for internal services and APIs.
 
 
 
-- **[OpenZiti (`openziti/ziti`)](https://github.com/openziti/ziti)** [![GitHub stars](https://img.shields.io/github/stars/openziti/ziti?style=social&color=white)](https://github.com/openziti/ziti/stargazers)  
+- **[OpenZiti (`openziti/ziti`)](https://github.com/openziti/ziti)** [![GitHub_Stars](https://img.shields.io/github/stars/openziti/ziti?style=social&color=white)](https://github.com/openziti/ziti/stargazers)  
 
   Apache-2.0 programmable zero-trust overlay network and SDK embedding mutual TLS (mTLS) cryptographic machine identity directly into applications with zero open inbound ports.
 
 
 
-- **[HashiCorp Boundary (`hashicorp/boundary`)](https://github.com/hashicorp/boundary)** [![GitHub stars](https://img.shields.io/github/stars/hashicorp/boundary?style=social&color=white)](https://github.com/hashicorp/boundary/stargazers)  
+- **[HashiCorp Boundary (`hashicorp/boundary`)](https://github.com/hashicorp/boundary)** [![GitHub_Stars](https://img.shields.io/github/stars/hashicorp/boundary?style=social&color=white)](https://github.com/hashicorp/boundary/stargazers)  
 
   Open-source identity-based access management controller providing dynamic session brokering to private hosts and services without exposing network credentials.
 
 
 
-- **[SPIFFE & SPIRE (`spiffe/spire`)](https://github.com/spiffe/spire)** [![GitHub stars](https://img.shields.io/github/stars/spiffe/spire?style=social&color=white)](https://github.com/spiffe/spire/stargazers)  
+- **[SPIFFE & SPIRE (`spiffe/spire`)](https://github.com/spiffe/spire)** [![GitHub_Stars](https://img.shields.io/github/stars/spiffe/spire?style=social&color=white)](https://github.com/spiffe/spire/stargazers)  
 
   CNCF graduated open-source workload identity control plane issuing short-lived, cryptographically verifiable X.509 and JWT SVIDs to services via hardware/platform attestation.
 
 
 
-- **[Conjur Open Source (`cyberark/conjur`)](https://github.com/cyberark/conjur)** [![GitHub stars](https://img.shields.io/github/stars/cyberark/conjur?style=social&color=white)](https://github.com/cyberark/conjur/stargazers)  
+- **[Conjur Open Source (`cyberark/conjur`)](https://github.com/cyberark/conjur)** [![GitHub_Stars](https://img.shields.io/github/stars/cyberark/conjur?style=social&color=white)](https://github.com/cyberark/conjur/stargazers)  
 
   Apache-2.0 secrets management and machine identity authorization engine providing declarative RBAC policies for containers, CI/CD pipelines, and cloud workloads.
 
 
 
-- **[Tornjak (`spiffe/tornjak`)](https://github.com/spiffe/tornjak)** [![GitHub stars](https://img.shields.io/github/stars/spiffe/tornjak?style=social&color=white)](https://github.com/spiffe/tornjak/stargazers)  
+- **[Tornjak (`spiffe/tornjak`)](https://github.com/spiffe/tornjak)** [![GitHub_Stars](https://img.shields.io/github/stars/spiffe/tornjak?style=social&color=white)](https://github.com/spiffe/tornjak/stargazers)  
 
   Open-source management plane and web UI providing centralized visibility, registration entry management, and federation controls across SPIRE server deployments.
 
